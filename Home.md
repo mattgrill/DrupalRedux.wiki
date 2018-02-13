@@ -6,6 +6,10 @@ A Redux implementation for Drupal.
 
 If you have a series of React components you want to share some state between, and you want that state to persist across page refreshes.
 
+## Initial State & Local Storage
+
+Initial state is [loaded directly from local storage](https://github.com/mattgrill/DrupalRedux/blob/master/js/src/lib/localStorage.js#L1),  on the `state` key. Every change made to the redux store is saved to local storage.
+
 ## Getting Started
 
 A simple JavaScript API is exposed at, `Drupal.Redux`,
